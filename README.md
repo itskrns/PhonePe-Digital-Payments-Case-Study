@@ -1,68 +1,84 @@
-PhonePe Digital Payments Case Study – Python Project
+<h2>PhonePe Digital Payments Case Study – Python Project</h2>
 
-Project Overview
-This project analyzes PhonePe digital payment transactions and user demographics across Indian states and districts using Python. The analysis focuses on understanding transaction trends, user behavior, device usage, and regional adoption patterns, with a deeper drill-down into the state of Haryana. The entire analysis is performed in a Jupyter Notebook using Python-based data analysis and visualization libraries.
+PROJECT OVERVIEW
+This project analyzes PhonePe digital payment transactions and user demographics across Indian states and districts using Python. The analysis focuses on transaction trends, user adoption, device usage, and regional patterns, with a detailed drill-down on the state of Haryana. The complete analysis is implemented in a Jupyter Notebook.
 
-Role: Data Analyst (Project Owner)
-Tools Used: Python, Pandas, NumPy, Matplotlib, Seaborn
+ROLE AND TOOLS
 
-Business Objective
-The objective of this case study is to help digital payments stakeholders understand how transaction volumes, transaction value, device usage, and population factors influence adoption of UPI-based payments across regions. The project also validates data consistency between state-level and district-level aggregates to ensure reporting accuracy.
+- Role: Data Analyst (Project Owner)
+- Tools: Python, Pandas, NumPy, Matplotlib, Seaborn
 
-Datasets and Structure
-The analysis uses multiple sheets from the file phonepe_transactions.xlsx, each loaded into separate DataFrames.
+BUSINESS OBJECTIVE
 
-State-level Data
-Includes transactions count, transaction amount, average transaction value, registered users, app opens, and transaction-type split.
+- Understand drivers of digital payment adoption across regions
+- Analyze transaction growth and user behavior patterns
+- Validate data consistency between state-level and district-level reports
 
-District-level Data
-Includes district-wise transactions, amount, registered users, app opens, and demographic attributes such as population, area, and density.
+DATA SOURCES
+File: phonepe_transactions.xlsx
 
-Device Data
-Contains device brand usage by state, year, quarter, and registered users.
+Data includes:
 
-Initial Data Checks
-Verified data structure using head, tail, and mid-sample views
-Reviewed data types and summary statistics
-Calculated missing value percentages and identified columns with highest missingness
-Counted unique states and districts and identified the state with the highest number of districts
+- State-level transactions, transaction amount, registered users, app opens
+- Transaction type split (P2P, Recharge & Bills, Merchant Payments, etc.)
+- District-level transactions and users
+- District demographics such as population, area, and density
+- Device brand usage by state, year, and quarter
 
-Exploratory Data Analysis
-Computed year-wise transaction and amount trends by state
-Identified top 5 and bottom 5 states by transaction volume
-Determined the most frequent transaction type per state and year
-Identified the most popular device brand in each state based on registered users
-Extracted the most populated district per state and visualized population distribution
-Calculated average transaction value by state and ranked states accordingly
-Created a Year–Quarter period variable to analyze app opens over time
-Analyzed transaction type distribution for the latest period in Haryana
+DATA UNDERSTANDING AND QUALITY CHECKS
 
-Data Consistency and Validation
-Aggregated district-level totals for transactions, amount, and users
-Merged aggregated district data with state-level data
-Computed differences to identify mismatches between district and state totals
-Flagged and listed inconsistent records for further validation
+- Verified dataset structure using head, tail, and sample records
+- Reviewed data types and summary statistics
+- Calculated missing value percentages and flagged high-missing columns
+- Counted unique states and districts and identified states with highest district coverage
 
-Advanced Analysis
-Merged state users data with aggregated population to compute users-to-population ratio by state
-Analyzed the relationship between population density and transaction volume using correlation and scatter plots
-Calculated average transaction amount per registered user for each state
-Computed device-brand user share within each state and visualized brand-wise distribution for Haryana
+EXPLORATORY DATA ANALYSIS
 
-Visualizations
-Time-series line chart showing transactions and transaction amount for Haryana across Year–Quarter
-Pie chart showing transaction type share in Haryana for a selected period
-Bar chart displaying district-wise population density for Haryana
-Additional bar and scatter plots supporting state-level and district-level insights
+- Analyzed year-wise transaction and amount trends by state
+- Identified top 5 and bottom 5 states by transaction volume
+- Determined dominant transaction type for each state and year
+- Identified most-used device brands based on registered users
+- Calculated average transaction value by state
+- Created a Year–Quarter period variable for time-series analysis
+- Analyzed app usage and transaction type distribution for Haryana
 
-Key Insights
-Transaction amounts in Haryana are growing faster than transaction counts, indicating increasing ticket sizes and deeper adoption after Covid
-Peer-to-peer payments dominate Haryana transactions, followed by recharge and merchant payments
-Population density shows a weak correlation with transaction volume, indicating widespread digital adoption beyond dense urban areas
-States such as Telangana, Karnataka, Andhra Pradesh, Rajasthan, and Delhi show higher average transaction values
-Android devices dominate PhonePe usage, with Xiaomi and Samsung being the most used brands in Haryana
+DATA VALIDATION AND CONSISTENCY
 
-How to Use the Notebook
-Open the Jupyter Notebook and run cells sequentially
-Ensure the Excel dataset is present in the same directory or update file paths accordingly
-Use generated plots and tables to explore state-wise and district-wise payment behavior
+- Aggregated district-level transactions, amounts, and users
+- Merged district aggregates with state-level data on State–Year–Quarter
+- Computed differences to identify mismatches between district and state totals
+- Flagged inconsistent records for validation
+
+ADVANCED ANALYSIS
+
+- Computed users-to-population ratio by merging user data with demographics
+- Analyzed relationship between population density and transaction volume
+- Calculated average transaction amount per registered user by state
+- Computed device-brand user share within each state
+- Performed Haryana-specific deep-dive analysis
+
+VISUALIZATIONS
+
+- Time-series line charts for transactions and transaction amounts
+- Bar charts for transaction types, device brands, and state comparisons
+- Scatter plots for population density versus transaction volume
+
+KEY INSIGHTS
+
+- Transaction value growth in Haryana outpaces transaction count growth, indicating rising ticket sizes
+- Peer-to-peer payments form the largest share of transactions
+- Population density shows weak correlation with transaction volume, indicating widespread digital adoption
+- States such as Telangana, Karnataka, Andhra Pradesh, Rajasthan, and Delhi show higher average transaction values
+- Android devices dominate PhonePe usage, with Xiaomi and Samsung leading in Haryana
+
+HOW TO USE
+
+- Open the Jupyter Notebook
+- Ensure the dataset is available in the same directory
+- Run cells sequentially to reproduce the analysis
+
+FUTURE IMPROVEMENTS
+
+- Extend analysis to newer PhonePe data releases
+- Add predictive modeling for transaction growth
+- Build an interactive dashboard for business users
